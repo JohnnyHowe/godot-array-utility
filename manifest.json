@@ -1,5 +1,4 @@
 {
-	"name": "array_utility",
 	"dependencies": {
 		"gdscript-script-test-runner": {
 			"url": "https://github.com/JohnnyHowe/gdscript-script-test-runner.git"
